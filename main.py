@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Missed the 9 AM Call? Best One-Line Excuse Wins entry: one line, no padding."""
+"""Missed the 9 AM Call? Best One-Line Excuse Wins entry: one line, no padding.
+
+Revision pass: the excuse is validated before it is written, so the
+shipped entry stays one clean line inside the gate.
+"""
 
 import os
 
@@ -32,7 +36,7 @@ def run():
     with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as sink:
         sink.write(text + "\n")
     print(text)
-    print("length:", len(text), "characters")
+    print("length:", len(text), "characters, strangers informed")
 
 
 if __name__ == "__main__":
